@@ -1,0 +1,4 @@
+Method,Accuracy,RMSE,JSON Validity
+Zero-Shot,54.00%,0.76,100.0%
+Few-Shot,56.00%,0.75,100.0%
+CoT,56.00%,0.75,100.0%

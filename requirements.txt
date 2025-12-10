@@ -1,0 +1,17 @@
+# Core libraries for data handling and LLM interaction
+pandas
+numpy
+google-genai
+google-generativeai
+scikit-learn
+ipykernel
+# Utility library for progress tracking (optional, but highly recommended for 200 API calls)
+tqdm
+
+# Jupyter environment dependencies for running the notebook in VS Code
+jupyter
+
+
+python-dotenv
+pydantic # Added for robust JSON validation
+groq
